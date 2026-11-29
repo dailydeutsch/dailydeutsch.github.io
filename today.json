@@ -1,43 +1,43 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "levels": {
   "1": {
-   "day": 8,
+   "day": 9,
    "of": 313,
    "entry": {
-    "w": "Karotte",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "kaˈʁɔtə",
-    "en": "carrot",
-    "ex": "Karotten sind gut für die Augen.",
-    "exEn": "Carrots are good for your eyes."
+    "w": "Gemüse",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ɡəˈmyːzə",
+    "en": "vegetables",
+    "ex": "Frisches Gemüse ist gesund.",
+    "exEn": "Fresh vegetables are healthy."
    }
   },
   "2": {
-   "day": 8,
+   "day": 9,
    "of": 52,
    "entry": {
-    "w": "Wanderlust",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈvandɐˌlʊst",
-    "en": "the urge to wander and travel",
-    "ex": "Ihre Wanderlust führte sie um die Welt.",
-    "exEn": "Her wanderlust took her around the world."
+    "w": "Kummerspeck",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈkʊmɐˌʃpɛk",
+    "en": "weight gained from emotional eating",
+    "ex": "Nach der Trennung kam der Kummerspeck.",
+    "exEn": "After the breakup came the comfort-eating weight."
    }
   },
   "3": {
-   "day": 8,
+   "day": 9,
    "of": 135,
    "entry": {
-    "w": "Auflassung",
+    "w": "Zession",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈaʊ̯flasʊŋ",
-    "en": "conveyance, the formal agreement to transfer land ownership",
-    "ex": "Bei der Auflassung (Paragraf 925 BGB) einigen sich Käufer und Verkäufer unter Anwesenheit eines Notars über die Grundstücksübertragung.",
-    "exEn": "In the conveyance (section 925 of the German Civil Code), buyer and seller agree on the transfer of the property in the presence of a notary."
+    "ipa": "t͡sɛˈsi̯oːn",
+    "en": "assignment, transfer of a claim to a new creditor",
+    "ex": "Für bestimmte Zessionen gibt es eine Offenlegungspflicht.",
+    "exEn": "Certain assignments of claims are subject to a duty of disclosure."
    }
   }
  }
