@@ -1,43 +1,43 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "levels": {
   "1": {
-   "day": 9,
+   "day": 10,
    "of": 313,
    "entry": {
-    "w": "Gemüse",
+    "w": "Obst",
     "a": "das",
     "pos": "noun · neuter",
-    "ipa": "ɡəˈmyːzə",
-    "en": "vegetables",
-    "ex": "Frisches Gemüse ist gesund.",
-    "exEn": "Fresh vegetables are healthy."
+    "ipa": "oːpst",
+    "en": "fruit",
+    "ex": "Zum Nachtisch gibt es Obst.",
+    "exEn": "For dessert there is fruit."
    }
   },
   "2": {
-   "day": 9,
+   "day": 10,
    "of": 52,
    "entry": {
-    "w": "Kummerspeck",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈkʊmɐˌʃpɛk",
-    "en": "weight gained from emotional eating",
-    "ex": "Nach der Trennung kam der Kummerspeck.",
-    "exEn": "After the breakup came the comfort-eating weight."
+    "w": "Vorfreude",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˈfoːɐ̯ˌfʁɔʏ̯də",
+    "en": "joyful anticipation",
+    "ex": "Die Vorfreude auf den Urlaub ist groß.",
+    "exEn": "The anticipation of the holiday is great."
    }
   },
   "3": {
-   "day": 9,
+   "day": 10,
    "of": 135,
    "entry": {
-    "w": "Zession",
+    "w": "Hypothek",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "t͡sɛˈsi̯oːn",
-    "en": "assignment, transfer of a claim to a new creditor",
-    "ex": "Für bestimmte Zessionen gibt es eine Offenlegungspflicht.",
-    "exEn": "Certain assignments of claims are subject to a duty of disclosure."
+    "ipa": "hypoˈteːk",
+    "en": "mortgage, a charge on real property",
+    "ex": "Zur Besicherung des Kredits hat das Unternehmen der Bank eine Hypothek auf seine Werkhalle eingeräumt.",
+    "exEn": "To secure the loan, the company granted the bank a mortgage on its factory building."
    }
   }
  }
