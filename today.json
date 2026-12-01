@@ -1,43 +1,43 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "levels": {
   "1": {
-   "day": 10,
+   "day": 11,
    "of": 313,
    "entry": {
-    "w": "Obst",
+    "w": "Salz",
     "a": "das",
     "pos": "noun · neuter",
-    "ipa": "oːpst",
-    "en": "fruit",
-    "ex": "Zum Nachtisch gibt es Obst.",
-    "exEn": "For dessert there is fruit."
+    "ipa": "zalt͡s",
+    "en": "salt",
+    "ex": "Gib noch etwas Salz dazu.",
+    "exEn": "Add a little more salt."
    }
   },
   "2": {
-   "day": 10,
+   "day": 11,
    "of": 52,
    "entry": {
-    "w": "Vorfreude",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈfoːɐ̯ˌfʁɔʏ̯də",
-    "en": "joyful anticipation",
-    "ex": "Die Vorfreude auf den Urlaub ist groß.",
-    "exEn": "The anticipation of the holiday is great."
+    "w": "Bauchgefühl",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈbaʊ̯xɡəˌfyːl",
+    "en": "gut feeling, intuition",
+    "ex": "Hör auf dein Bauchgefühl.",
+    "exEn": "Listen to your gut feeling."
    }
   },
   "3": {
-   "day": 10,
+   "day": 11,
    "of": 135,
    "entry": {
-    "w": "Hypothek",
+    "w": "Abtretung",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "hypoˈteːk",
-    "en": "mortgage, a charge on real property",
-    "ex": "Zur Besicherung des Kredits hat das Unternehmen der Bank eine Hypothek auf seine Werkhalle eingeräumt.",
-    "exEn": "To secure the loan, the company granted the bank a mortgage on its factory building."
+    "ipa": "ˈapˌtʁeːtʊŋ",
+    "en": "assignment, transfer of a right or claim",
+    "ex": "Nach der Abtretung der Herzogtümer Lothringen-Bar beauftragte Franz Stephan von Lothringen (1708-1765) Saint-Urbain mit der Übersiedlung des lothringischen Münz- und Medaillienkabinetts nach Wien, das mit der bestehenden Sammlung Karls VI. vereint wurde.",
+    "exEn": "After the cession of the duchies of Lorraine-Bar, Franz Stephan of Lorraine (1708-1765) commissioned Saint-Urbain to move the Lorraine coin and medal collection to Vienna, where it was merged with the existing collection of Charles VI."
    }
   }
  }
