@@ -1,43 +1,43 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "levels": {
   "1": {
-   "day": 11,
+   "day": 12,
    "of": 313,
    "entry": {
-    "w": "Salz",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "zalt͡s",
-    "en": "salt",
-    "ex": "Gib noch etwas Salz dazu.",
-    "exEn": "Add a little more salt."
+    "w": "Pfeffer",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈpfɛfɐ",
+    "en": "pepper",
+    "ex": "Pfeffer macht das Essen würziger.",
+    "exEn": "Pepper makes food more seasoned."
    }
   },
   "2": {
-   "day": 11,
+   "day": 12,
    "of": 52,
    "entry": {
-    "w": "Bauchgefühl",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ˈbaʊ̯xɡəˌfyːl",
-    "en": "gut feeling, intuition",
-    "ex": "Hör auf dein Bauchgefühl.",
-    "exEn": "Listen to your gut feeling."
+    "w": "Zeitgeist",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈt͡saɪ̯tˌɡaɪ̯st",
+    "en": "the spirit of the times",
+    "ex": "Der Film trifft den Zeitgeist.",
+    "exEn": "The film captures the spirit of the times."
    }
   },
   "3": {
-   "day": 11,
+   "day": 12,
    "of": 135,
    "entry": {
-    "w": "Abtretung",
+    "w": "Verfassungsbeschwerde",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈapˌtʁeːtʊŋ",
-    "en": "assignment, transfer of a right or claim",
-    "ex": "Nach der Abtretung der Herzogtümer Lothringen-Bar beauftragte Franz Stephan von Lothringen (1708-1765) Saint-Urbain mit der Übersiedlung des lothringischen Münz- und Medaillienkabinetts nach Wien, das mit der bestehenden Sammlung Karls VI. vereint wurde.",
-    "exEn": "After the cession of the duchies of Lorraine-Bar, Franz Stephan of Lorraine (1708-1765) commissioned Saint-Urbain to move the Lorraine coin and medal collection to Vienna, where it was merged with the existing collection of Charles VI."
+    "ipa": "fɛɐ̯ˈfasʊŋsbəˌʃveːɐ̯də",
+    "en": "constitutional complaint to the Federal Constitutional Court",
+    "ex": "Verfassungsbeschwerden sind am Aktenzeichen „BvR“ zu erkennen. Es handelt sich bei Weitem um die häufigste Verfahrensart beim Bundesverfassungsgericht.",
+    "exEn": "Constitutional complaints can be recognised by the file reference 'BvR'. It is by far the most common type of proceedings before the Federal Constitutional Court."
    }
   }
  }
