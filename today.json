@@ -1,43 +1,43 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-04",
  "levels": {
   "1": {
-   "day": 12,
+   "day": 14,
    "of": 313,
    "entry": {
-    "w": "Pfeffer",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈpfɛfɐ",
-    "en": "pepper",
-    "ex": "Pfeffer macht das Essen würziger.",
-    "exEn": "Pepper makes food more seasoned."
+    "w": "Mehl",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "meːl",
+    "en": "flour",
+    "ex": "Für den Kuchen brauchen wir Mehl.",
+    "exEn": "For the cake we need flour."
    }
   },
   "2": {
-   "day": 12,
+   "day": 14,
    "of": 52,
    "entry": {
-    "w": "Zeitgeist",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈt͡saɪ̯tˌɡaɪ̯st",
-    "en": "the spirit of the times",
-    "ex": "Der Film trifft den Zeitgeist.",
-    "exEn": "The film captures the spirit of the times."
+    "w": "Fingerspitzengefühl",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈfɪŋɐˌʃpɪt͡sn̩ɡəˌfyːl",
+    "en": "tact, fingertip intuition",
+    "ex": "Dafür braucht man Fingerspitzengefühl.",
+    "exEn": "That requires real tact and intuition."
    }
   },
   "3": {
-   "day": 12,
+   "day": 14,
    "of": 135,
    "entry": {
-    "w": "Verfassungsbeschwerde",
+    "w": "Anamnese",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "fɛɐ̯ˈfasʊŋsbəˌʃveːɐ̯də",
-    "en": "constitutional complaint to the Federal Constitutional Court",
-    "ex": "Verfassungsbeschwerden sind am Aktenzeichen „BvR“ zu erkennen. Es handelt sich bei Weitem um die häufigste Verfahrensart beim Bundesverfassungsgericht.",
-    "exEn": "Constitutional complaints can be recognised by the file reference 'BvR'. It is by far the most common type of proceedings before the Federal Constitutional Court."
+    "ipa": "anamˈneːzə",
+    "en": "medical history, a patient's history taken by a doctor",
+    "ex": "Die Anamnese ist ein wichtiger Bestandteil der Diagnosefindung.",
+    "exEn": "Taking the medical history is an important part of reaching a diagnosis."
    }
   }
  }
