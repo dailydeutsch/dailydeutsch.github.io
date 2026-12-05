@@ -1,43 +1,43 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "levels": {
   "1": {
-   "day": 14,
+   "day": 15,
    "of": 313,
    "entry": {
-    "w": "Mehl",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "meːl",
-    "en": "flour",
-    "ex": "Für den Kuchen brauchen wir Mehl.",
-    "exEn": "For the cake we need flour."
+    "w": "Butter",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˈbʊtɐ",
+    "en": "butter",
+    "ex": "Lass die Butter in der Pfanne schmelzen.",
+    "exEn": "Let the butter melt in the pan."
    }
   },
   "2": {
-   "day": 14,
+   "day": 15,
    "of": 52,
    "entry": {
-    "w": "Fingerspitzengefühl",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ˈfɪŋɐˌʃpɪt͡sn̩ɡəˌfyːl",
-    "en": "tact, fingertip intuition",
-    "ex": "Dafür braucht man Fingerspitzengefühl.",
-    "exEn": "That requires real tact and intuition."
+    "w": "Sehnsucht",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˈzeːnˌzʊxt",
+    "en": "deep longing, yearning",
+    "ex": "Sehnsucht ist ein starkes Gefühl.",
+    "exEn": "Longing is a powerful feeling."
    }
   },
   "3": {
-   "day": 14,
+   "day": 15,
    "of": 135,
    "entry": {
-    "w": "Anamnese",
+    "w": "Ätiologie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "anamˈneːzə",
-    "en": "medical history, a patient's history taken by a doctor",
-    "ex": "Die Anamnese ist ein wichtiger Bestandteil der Diagnosefindung.",
-    "exEn": "Taking the medical history is an important part of reaching a diagnosis."
+    "ipa": "ɛti̯oloˈɡiː",
+    "en": "aetiology, the study of the causes of disease",
+    "ex": "Die Ätiologie wird vor allem in der Medizin angewandt.",
+    "exEn": "Aetiology is used above all in medicine."
    }
   }
  }
