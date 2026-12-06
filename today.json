@@ -1,43 +1,43 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "levels": {
   "1": {
-   "day": 15,
+   "day": 16,
    "of": 313,
    "entry": {
-    "w": "Butter",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈbʊtɐ",
-    "en": "butter",
-    "ex": "Lass die Butter in der Pfanne schmelzen.",
-    "exEn": "Let the butter melt in the pan."
+    "w": "Öl",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "øːl",
+    "en": "oil",
+    "ex": "Erhitze das Öl in der Pfanne.",
+    "exEn": "Heat the oil in the pan."
    }
   },
   "2": {
-   "day": 15,
+   "day": 16,
    "of": 52,
    "entry": {
-    "w": "Sehnsucht",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈzeːnˌzʊxt",
-    "en": "deep longing, yearning",
-    "ex": "Sehnsucht ist ein starkes Gefühl.",
-    "exEn": "Longing is a powerful feeling."
+    "w": "Weltschmerz",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈvɛltˌʃmɛʁt͡s",
+    "en": "world-weariness, sorrow over the state of the world",
+    "ex": "Manchmal überkommt mich Weltschmerz.",
+    "exEn": "Sometimes a world-weariness comes over me."
    }
   },
   "3": {
-   "day": 15,
+   "day": 16,
    "of": 135,
    "entry": {
-    "w": "Ätiologie",
+    "w": "Pathogenese",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ɛti̯oloˈɡiː",
-    "en": "aetiology, the study of the causes of disease",
-    "ex": "Die Ätiologie wird vor allem in der Medizin angewandt.",
-    "exEn": "Aetiology is used above all in medicine."
+    "ipa": "patoɡeˈneːzə",
+    "en": "pathogenesis, how a disease develops",
+    "ex": "Die Pathogenese der Schizophrenie, einer komplexen psychiatrischen Erkrankung, ist noch ungeklärt.",
+    "exEn": "The pathogenesis of schizophrenia, a complex psychiatric illness, is still unexplained."
    }
   }
  }
