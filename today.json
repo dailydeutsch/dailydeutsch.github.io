@@ -1,43 +1,43 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "levels": {
   "1": {
-   "day": 16,
+   "day": 17,
    "of": 313,
    "entry": {
-    "w": "Öl",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "øːl",
-    "en": "oil",
-    "ex": "Erhitze das Öl in der Pfanne.",
-    "exEn": "Heat the oil in the pan."
+    "w": "Milch",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "mɪlç",
+    "en": "milk",
+    "ex": "Milch gehört in den Kühlschrank.",
+    "exEn": "Milk belongs in the fridge."
    }
   },
   "2": {
-   "day": 16,
+   "day": 17,
    "of": 52,
    "entry": {
-    "w": "Weltschmerz",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈvɛltˌʃmɛʁt͡s",
-    "en": "world-weariness, sorrow over the state of the world",
-    "ex": "Manchmal überkommt mich Weltschmerz.",
-    "exEn": "Sometimes a world-weariness comes over me."
+    "w": "doch",
+    "a": "",
+    "pos": "particle",
+    "ipa": "dɔx",
+    "en": "yes it is / but of course (contradicts a no)",
+    "ex": "Das stimmt doch!",
+    "exEn": "But that is true!"
    }
   },
   "3": {
-   "day": 16,
+   "day": 17,
    "of": 135,
    "entry": {
-    "w": "Pathogenese",
+    "w": "Letalität",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "patoɡeˈneːzə",
-    "en": "pathogenesis, how a disease develops",
-    "ex": "Die Pathogenese der Schizophrenie, einer komplexen psychiatrischen Erkrankung, ist noch ungeklärt.",
-    "exEn": "The pathogenesis of schizophrenia, a complex psychiatric illness, is still unexplained."
+    "ipa": "letaliˈtɛːt",
+    "en": "case fatality rate, lethality of a disease",
+    "ex": "Dieser Typ der Hirnblutung hat eine Letalität von 50-80%.",
+    "exEn": "This type of brain haemorrhage has a case fatality rate of 50 to 80 percent."
    }
   }
  }
