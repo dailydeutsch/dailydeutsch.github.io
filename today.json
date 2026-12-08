@@ -1,43 +1,43 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "levels": {
   "1": {
-   "day": 17,
+   "day": 18,
    "of": 313,
    "entry": {
-    "w": "Milch",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "mɪlç",
-    "en": "milk",
-    "ex": "Milch gehört in den Kühlschrank.",
-    "exEn": "Milk belongs in the fridge."
+    "w": "Käse",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈkɛːzə",
+    "en": "cheese",
+    "ex": "Der Käse schmilzt auf der Pizza.",
+    "exEn": "The cheese melts on the pizza."
    }
   },
   "2": {
-   "day": 17,
+   "day": 18,
    "of": 52,
    "entry": {
-    "w": "doch",
+    "w": "halt",
     "a": "",
     "pos": "particle",
-    "ipa": "dɔx",
-    "en": "yes it is / but of course (contradicts a no)",
-    "ex": "Das stimmt doch!",
-    "exEn": "But that is true!"
+    "ipa": "halt",
+    "en": "just, simply (that is how it is)",
+    "ex": "Das ist halt so.",
+    "exEn": "That is just how it is."
    }
   },
   "3": {
-   "day": 17,
+   "day": 18,
    "of": 135,
    "entry": {
-    "w": "Letalität",
+    "w": "Prävalenz",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "letaliˈtɛːt",
-    "en": "case fatality rate, lethality of a disease",
-    "ex": "Dieser Typ der Hirnblutung hat eine Letalität von 50-80%.",
-    "exEn": "This type of brain haemorrhage has a case fatality rate of 50 to 80 percent."
+    "ipa": "pʁɛvaˈlɛnt͡s",
+    "en": "prevalence, share of a population with a disease",
+    "ex": "Die Prävalenz des Typ 1-Diabetes nimmt generell zu, und die Kinder sind bei der Erstmanifestation immer jünger.",
+    "exEn": "The prevalence of type 1 diabetes is generally rising, and children are ever younger when it first appears."
    }
   }
  }
