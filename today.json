@@ -1,43 +1,43 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "levels": {
   "1": {
-   "day": 18,
+   "day": 19,
    "of": 313,
    "entry": {
-    "w": "Käse",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈkɛːzə",
-    "en": "cheese",
-    "ex": "Der Käse schmilzt auf der Pizza.",
-    "exEn": "The cheese melts on the pizza."
+    "w": "Ei",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "aɪ̯",
+    "en": "egg",
+    "ex": "Ein Ei zum Frühstück.",
+    "exEn": "An egg for breakfast."
    }
   },
   "2": {
-   "day": 18,
+   "day": 19,
    "of": 52,
    "entry": {
-    "w": "halt",
+    "w": "eben",
     "a": "",
     "pos": "particle",
-    "ipa": "halt",
-    "en": "just, simply (that is how it is)",
-    "ex": "Das ist halt so.",
-    "exEn": "That is just how it is."
+    "ipa": "ˈeːbn̩",
+    "en": "exactly / just (that is how it is)",
+    "ex": "Das habe ich eben gesagt.",
+    "exEn": "That is exactly what I said."
    }
   },
   "3": {
-   "day": 18,
+   "day": 19,
    "of": 135,
    "entry": {
-    "w": "Prävalenz",
+    "w": "Pharmakologie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "pʁɛvaˈlɛnt͡s",
-    "en": "prevalence, share of a population with a disease",
-    "ex": "Die Prävalenz des Typ 1-Diabetes nimmt generell zu, und die Kinder sind bei der Erstmanifestation immer jünger.",
-    "exEn": "The prevalence of type 1 diabetes is generally rising, and children are ever younger when it first appears."
+    "ipa": "faʁmakoloˈɡiː",
+    "en": "pharmacology, the study of drugs and their effects",
+    "ex": "In der experimentellen Pharmakologie wird anhand von Modellsystemen versucht, die pharmakologischen Eigenschaften eines (potenziellen) Arzneistoffs oder einer Arzneimittelzubereitung zu simulieren.",
+    "exEn": "In experimental pharmacology, model systems are used to try to simulate the pharmacological properties of a (potential) drug or medicinal preparation."
    }
   }
  }
