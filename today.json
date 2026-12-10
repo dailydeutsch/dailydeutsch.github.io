@@ -1,43 +1,43 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "levels": {
   "1": {
-   "day": 19,
+   "day": 20,
    "of": 313,
    "entry": {
-    "w": "Ei",
+    "w": "Fleisch",
     "a": "das",
     "pos": "noun · neuter",
-    "ipa": "aɪ̯",
-    "en": "egg",
-    "ex": "Ein Ei zum Frühstück.",
-    "exEn": "An egg for breakfast."
+    "ipa": "flaɪ̯ʃ",
+    "en": "meat",
+    "ex": "Das Fleisch muss gut durch sein.",
+    "exEn": "The meat needs to be cooked through well."
    }
   },
   "2": {
-   "day": 19,
+   "day": 20,
    "of": 52,
    "entry": {
-    "w": "eben",
+    "w": "mal",
     "a": "",
     "pos": "particle",
-    "ipa": "ˈeːbn̩",
-    "en": "exactly / just (that is how it is)",
-    "ex": "Das habe ich eben gesagt.",
-    "exEn": "That is exactly what I said."
+    "ipa": "maːl",
+    "en": "just, for a moment (softens a request)",
+    "ex": "Schau mal her!",
+    "exEn": "Just take a look here!"
    }
   },
   "3": {
-   "day": 19,
+   "day": 20,
    "of": 135,
    "entry": {
-    "w": "Pharmakologie",
+    "w": "Toxikologie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "faʁmakoloˈɡiː",
-    "en": "pharmacology, the study of drugs and their effects",
-    "ex": "In der experimentellen Pharmakologie wird anhand von Modellsystemen versucht, die pharmakologischen Eigenschaften eines (potenziellen) Arzneistoffs oder einer Arzneimittelzubereitung zu simulieren.",
-    "exEn": "In experimental pharmacology, model systems are used to try to simulate the pharmacological properties of a (potential) drug or medicinal preparation."
+    "ipa": "tɔksikoloˈɡiː",
+    "en": "toxicology, the science of poisons",
+    "ex": "Die Habersche Regel ist eine in der Toxikologie verwendete mathematische Beziehung zwischen der Konzentration eines Giftstoffes und der Dauer der Verabreichung, beziehungsweise Exposition, dieses Giftes.",
+    "exEn": "Haber's rule is a mathematical relationship used in toxicology between the concentration of a poison and the duration of its administration or exposure."
    }
   }
  }
