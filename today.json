@@ -1,43 +1,43 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "levels": {
   "1": {
-   "day": 20,
+   "day": 21,
    "of": 313,
    "entry": {
-    "w": "Fleisch",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "flaɪ̯ʃ",
-    "en": "meat",
-    "ex": "Das Fleisch muss gut durch sein.",
-    "exEn": "The meat needs to be cooked through well."
+    "w": "Fisch",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "fɪʃ",
+    "en": "fish",
+    "ex": "Frischer Fisch riecht nach Meer.",
+    "exEn": "Fresh fish smells of the sea."
    }
   },
   "2": {
-   "day": 20,
+   "day": 21,
    "of": 52,
    "entry": {
-    "w": "mal",
+    "w": "schon",
     "a": "",
-    "pos": "particle",
-    "ipa": "maːl",
-    "en": "just, for a moment (softens a request)",
-    "ex": "Schau mal her!",
-    "exEn": "Just take a look here!"
+    "pos": "particle / adverb",
+    "ipa": "ʃoːn",
+    "en": "already; admittedly; go ahead",
+    "ex": "Das wird schon klappen.",
+    "exEn": "That will work out, you will see."
    }
   },
   "3": {
-   "day": 20,
+   "day": 21,
    "of": 135,
    "entry": {
-    "w": "Toxikologie",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "tɔksikoloˈɡiː",
-    "en": "toxicology, the science of poisons",
-    "ex": "Die Habersche Regel ist eine in der Toxikologie verwendete mathematische Beziehung zwischen der Konzentration eines Giftstoffes und der Dauer der Verabreichung, beziehungsweise Exposition, dieses Giftes.",
-    "exEn": "Haber's rule is a mathematical relationship used in toxicology between the concentration of a poison and the duration of its administration or exposure."
+    "w": "nosokomial",
+    "a": "",
+    "pos": "adjective",
+    "ipa": "nozokoˈmi̯aːl",
+    "en": "nosocomial, acquired in hospital",
+    "ex": "Laut Definition des Centers for Desease Control and Prevention (CDC) gelten alle im Krankenhaus sowie in anderen medizinischen Einrichtungen erworbenen Infektionen als nosokomial.",
+    "exEn": "According to the definition of the Centers for Disease Control and Prevention (CDC), all infections acquired in hospital or in other medical facilities count as nosocomial."
    }
   }
  }
