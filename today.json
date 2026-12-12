@@ -1,43 +1,43 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "levels": {
   "1": {
-   "day": 21,
+   "day": 22,
    "of": 313,
    "entry": {
-    "w": "Fisch",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "fɪʃ",
-    "en": "fish",
-    "ex": "Frischer Fisch riecht nach Meer.",
-    "exEn": "Fresh fish smells of the sea."
+    "w": "Hühnchen",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈhyːnçən",
+    "en": "chicken (food)",
+    "ex": "Das Hühnchen brät im Ofen.",
+    "exEn": "The chicken is roasting in the oven."
    }
   },
   "2": {
-   "day": 21,
+   "day": 22,
    "of": 52,
    "entry": {
-    "w": "schon",
+    "w": "denn",
     "a": "",
-    "pos": "particle / adverb",
-    "ipa": "ʃoːn",
-    "en": "already; admittedly; go ahead",
-    "ex": "Das wird schon klappen.",
-    "exEn": "That will work out, you will see."
+    "pos": "particle",
+    "ipa": "dɛn",
+    "en": "then (in questions, adds interest)",
+    "ex": "Was machst du denn heute?",
+    "exEn": "So what are you doing today?"
    }
   },
   "3": {
-   "day": 21,
+   "day": 22,
    "of": 135,
    "entry": {
-    "w": "nosokomial",
-    "a": "",
-    "pos": "adjective",
-    "ipa": "nozokoˈmi̯aːl",
-    "en": "nosocomial, acquired in hospital",
-    "ex": "Laut Definition des Centers for Desease Control and Prevention (CDC) gelten alle im Krankenhaus sowie in anderen medizinischen Einrichtungen erworbenen Infektionen als nosokomial.",
-    "exEn": "According to the definition of the Centers for Disease Control and Prevention (CDC), all infections acquired in hospital or in other medical facilities count as nosocomial."
+    "w": "Drehmoment",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈdʁeːmoˌmɛnt",
+    "en": "torque, turning force",
+    "ex": "Der bei Automobilen verwendete Begriff ‚maximales Drehmoment eines Verbrennungsmotors bei einer bestimmten Drehzahl‘ bezeichnet das maximale vom Motor an der Kurbelwelle abgegebene Drehmoment.",
+    "exEn": "In cars, the term 'maximum torque of a combustion engine at a given speed' denotes the maximum torque the engine delivers at the crankshaft."
    }
   }
  }
