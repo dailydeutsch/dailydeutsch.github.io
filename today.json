@@ -1,43 +1,43 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "levels": {
   "1": {
-   "day": 22,
+   "day": 23,
    "of": 313,
    "entry": {
-    "w": "Hühnchen",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ˈhyːnçən",
-    "en": "chicken (food)",
-    "ex": "Das Hühnchen brät im Ofen.",
-    "exEn": "The chicken is roasting in the oven."
+    "w": "Reis",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ʁaɪ̯s",
+    "en": "rice",
+    "ex": "Reis passt gut zu Gemüse.",
+    "exEn": "Rice goes well with vegetables."
    }
   },
   "2": {
-   "day": 22,
+   "day": 23,
    "of": 52,
    "entry": {
-    "w": "denn",
+    "w": "eigentlich",
     "a": "",
-    "pos": "particle",
-    "ipa": "dɛn",
-    "en": "then (in questions, adds interest)",
-    "ex": "Was machst du denn heute?",
-    "exEn": "So what are you doing today?"
+    "pos": "adverb",
+    "ipa": "ˈaɪ̯ɡn̩tlɪç",
+    "en": "actually, really",
+    "ex": "Eigentlich wollte ich früher gehen.",
+    "exEn": "Actually I wanted to leave earlier."
    }
   },
   "3": {
-   "day": 22,
+   "day": 23,
    "of": 135,
    "entry": {
-    "w": "Drehmoment",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ˈdʁeːmoˌmɛnt",
-    "en": "torque, turning force",
-    "ex": "Der bei Automobilen verwendete Begriff ‚maximales Drehmoment eines Verbrennungsmotors bei einer bestimmten Drehzahl‘ bezeichnet das maximale vom Motor an der Kurbelwelle abgegebene Drehmoment.",
-    "exEn": "In cars, the term 'maximum torque of a combustion engine at a given speed' denotes the maximum torque the engine delivers at the crankshaft."
+    "w": "Resonanz",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ʁezoˈnant͡s",
+    "en": "resonance, vibration set off by an outside impulse",
+    "ex": "Bei der Kernspintomographie kommt es zur Resonanz der Atomkerne durch ein starkes Magnetfeld.",
+    "exEn": "In magnetic resonance imaging, the atomic nuclei are brought into resonance by a strong magnetic field."
    }
   }
  }
