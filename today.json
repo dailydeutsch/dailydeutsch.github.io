@@ -1,43 +1,43 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "levels": {
   "1": {
-   "day": 23,
+   "day": 24,
    "of": 313,
    "entry": {
-    "w": "Reis",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ʁaɪ̯s",
-    "en": "rice",
-    "ex": "Reis passt gut zu Gemüse.",
-    "exEn": "Rice goes well with vegetables."
+    "w": "Nudeln",
+    "a": "die",
+    "pos": "noun · feminine plural",
+    "ipa": "ˈnuːdl̩n",
+    "en": "pasta, noodles",
+    "ex": "Nudeln brauchen zehn Minuten.",
+    "exEn": "Pasta needs ten minutes."
    }
   },
   "2": {
-   "day": 23,
+   "day": 24,
    "of": 52,
    "entry": {
-    "w": "eigentlich",
+    "w": "überhaupt",
     "a": "",
     "pos": "adverb",
-    "ipa": "ˈaɪ̯ɡn̩tlɪç",
-    "en": "actually, really",
-    "ex": "Eigentlich wollte ich früher gehen.",
-    "exEn": "Actually I wanted to leave earlier."
+    "ipa": "yːbɐˈhaʊ̯pt",
+    "en": "at all; in general",
+    "ex": "Das stimmt überhaupt nicht.",
+    "exEn": "That is not true at all."
    }
   },
   "3": {
-   "day": 23,
+   "day": 24,
    "of": 135,
    "entry": {
-    "w": "Resonanz",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ʁezoˈnant͡s",
-    "en": "resonance, vibration set off by an outside impulse",
-    "ex": "Bei der Kernspintomographie kommt es zur Resonanz der Atomkerne durch ein starkes Magnetfeld.",
-    "exEn": "In magnetic resonance imaging, the atomic nuclei are brought into resonance by a strong magnetic field."
+    "w": "Wirkungsgrad",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈvɪʁkʊŋsˌɡʁaːt",
+    "en": "efficiency, ratio of useful output to input",
+    "ex": "Der Wirkungsgrad η ist eine dimensionslose Größe, welche die Effektivität eines Prozesses angibt.",
+    "exEn": "Efficiency η is a dimensionless quantity that indicates how effective a process is."
    }
   }
  }
