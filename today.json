@@ -1,43 +1,43 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "levels": {
   "1": {
-   "day": 24,
+   "day": 25,
    "of": 313,
    "entry": {
-    "w": "Nudeln",
+    "w": "Suppe",
     "a": "die",
-    "pos": "noun · feminine plural",
-    "ipa": "ˈnuːdl̩n",
-    "en": "pasta, noodles",
-    "ex": "Nudeln brauchen zehn Minuten.",
-    "exEn": "Pasta needs ten minutes."
+    "pos": "noun · feminine",
+    "ipa": "ˈzʊpə",
+    "en": "soup",
+    "ex": "Die Suppe ist noch zu heiß.",
+    "exEn": "The soup is still too hot."
    }
   },
   "2": {
-   "day": 24,
+   "day": 25,
    "of": 52,
    "entry": {
-    "w": "überhaupt",
+    "w": "sowieso",
     "a": "",
     "pos": "adverb",
-    "ipa": "yːbɐˈhaʊ̯pt",
-    "en": "at all; in general",
-    "ex": "Das stimmt überhaupt nicht.",
-    "exEn": "That is not true at all."
+    "ipa": "ˈzoːvizoː",
+    "en": "anyway, in any case",
+    "ex": "Ich komme sowieso zu spät.",
+    "exEn": "I will be late anyway."
    }
   },
   "3": {
-   "day": 24,
+   "day": 25,
    "of": 135,
    "entry": {
-    "w": "Wirkungsgrad",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈvɪʁkʊŋsˌɡʁaːt",
-    "en": "efficiency, ratio of useful output to input",
-    "ex": "Der Wirkungsgrad η ist eine dimensionslose Größe, welche die Effektivität eines Prozesses angibt.",
-    "exEn": "Efficiency η is a dimensionless quantity that indicates how effective a process is."
+    "w": "Getriebe",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ɡəˈtʁiːbə",
+    "en": "gearbox, transmission",
+    "ex": "Mein Fahrrad hat ein Getriebe mit drei Gängen.",
+    "exEn": "My bicycle has a gearbox with three gears."
    }
   }
  }
