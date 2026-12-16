@@ -1,43 +1,43 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "levels": {
   "1": {
-   "day": 25,
+   "day": 26,
    "of": 313,
    "entry": {
-    "w": "Suppe",
+    "w": "Pfanne",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈzʊpə",
-    "en": "soup",
-    "ex": "Die Suppe ist noch zu heiß.",
-    "exEn": "The soup is still too hot."
+    "ipa": "ˈpfanə",
+    "en": "frying pan",
+    "ex": "Stell die Pfanne auf den Herd.",
+    "exEn": "Put the pan on the stove."
    }
   },
   "2": {
-   "day": 25,
+   "day": 26,
    "of": 52,
    "entry": {
-    "w": "sowieso",
-    "a": "",
-    "pos": "adverb",
-    "ipa": "ˈzoːvizoː",
-    "en": "anyway, in any case",
-    "ex": "Ich komme sowieso zu spät.",
-    "exEn": "I will be late anyway."
+    "w": "Quatsch",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "kvatʃ",
+    "en": "nonsense, rubbish",
+    "ex": "Das ist doch Quatsch!",
+    "exEn": "That is nonsense!"
    }
   },
   "3": {
-   "day": 25,
+   "day": 26,
    "of": 135,
    "entry": {
-    "w": "Getriebe",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ɡəˈtʁiːbə",
-    "en": "gearbox, transmission",
-    "ex": "Mein Fahrrad hat ein Getriebe mit drei Gängen.",
-    "exEn": "My bicycle has a gearbox with three gears."
+    "w": "Elastizität",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "elastit͡siˈtɛːt",
+    "en": "elasticity, the ability to return to shape",
+    "ex": "Gummi hat eine starke Elastizität.",
+    "exEn": "Rubber is highly elastic."
    }
   }
  }
