@@ -1,43 +1,43 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "levels": {
   "1": {
-   "day": 26,
+   "day": 27,
    "of": 313,
    "entry": {
-    "w": "Pfanne",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈpfanə",
-    "en": "frying pan",
-    "ex": "Stell die Pfanne auf den Herd.",
-    "exEn": "Put the pan on the stove."
+    "w": "Topf",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "tɔpf",
+    "en": "pot",
+    "ex": "Der Topf steht auf dem Herd.",
+    "exEn": "The pot is on the stove."
    }
   },
   "2": {
-   "day": 26,
+   "day": 27,
    "of": 52,
    "entry": {
-    "w": "Quatsch",
+    "w": "Mist",
     "a": "der",
     "pos": "noun · masculine",
-    "ipa": "kvatʃ",
-    "en": "nonsense, rubbish",
-    "ex": "Das ist doch Quatsch!",
-    "exEn": "That is nonsense!"
+    "ipa": "mɪst",
+    "en": "damn!; dung, rubbish",
+    "ex": "Mist, ich habe den Zug verpasst!",
+    "exEn": "Damn, I missed the train!"
    }
   },
   "3": {
-   "day": 26,
+   "day": 27,
    "of": 135,
    "entry": {
-    "w": "Elastizität",
+    "w": "Steifigkeit",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "elastit͡siˈtɛːt",
-    "en": "elasticity, the ability to return to shape",
-    "ex": "Gummi hat eine starke Elastizität.",
-    "exEn": "Rubber is highly elastic."
+    "ipa": "ˈʃtaɪ̯fɪçkaɪ̯t",
+    "en": "stiffness, resistance to elastic deformation",
+    "ex": "Die Steifigkeit eines Körpers ist von dessen Werkstoff sowie der Geometrie abhängig.",
+    "exEn": "The stiffness of a body depends on its material and its geometry."
    }
   }
  }
