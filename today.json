@@ -1,43 +1,43 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "levels": {
   "1": {
-   "day": 28,
+   "day": 29,
    "of": 313,
    "entry": {
-    "w": "Ofen",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈoːfn̩",
-    "en": "oven",
-    "ex": "Heize den Ofen auf 180 Grad vor.",
-    "exEn": "Preheat the oven to 180 degrees."
+    "w": "Messer",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈmɛsɐ",
+    "en": "knife",
+    "ex": "Das Messer ist sehr scharf.",
+    "exEn": "The knife is very sharp."
    }
   },
   "2": {
-   "day": 28,
+   "day": 29,
    "of": 52,
    "entry": {
-    "w": "vorhin",
+    "w": "nachher",
     "a": "",
     "pos": "adverb",
-    "ipa": "foːɐ̯ˈhɪn",
-    "en": "a moment ago, earlier",
-    "ex": "Vorhin war er noch hier.",
-    "exEn": "He was still here a moment ago."
+    "ipa": "ˈnaːxheːɐ̯",
+    "en": "later, afterwards (today)",
+    "ex": "Das machen wir nachher.",
+    "exEn": "We will do that later."
    }
   },
   "3": {
-   "day": 28,
+   "day": 29,
    "of": 135,
    "entry": {
-    "w": "Härte",
+    "w": "Ermüdung",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈhɛʁtə",
-    "en": "hardness, resistance to being scratched or dented",
-    "ex": "Stahl besitzt eine große Härte.",
-    "exEn": "Steel is very hard."
+    "ipa": "ɛɐ̯ˈmyːdʊŋ",
+    "en": "fatigue, weakening of a material under repeated load",
+    "ex": "Am Ende des Kongresses war eine allgemeine Ermüdung festzustellen.",
+    "exEn": "By the end of the congress, general fatigue was noticeable."
    }
   }
  }
