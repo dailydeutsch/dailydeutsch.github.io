@@ -1,43 +1,43 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "levels": {
   "1": {
-   "day": 30,
+   "day": 31,
    "of": 313,
    "entry": {
-    "w": "Löffel",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈlœfl̩",
-    "en": "spoon",
-    "ex": "Rühr die Suppe mit dem Löffel um.",
-    "exEn": "Stir the soup with the spoon."
+    "w": "Gabel",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˈɡaːbl̩",
+    "en": "fork",
+    "ex": "Messer und Gabel liegen neben dem Teller.",
+    "exEn": "Knife and fork lie next to the plate."
    }
   },
   "2": {
-   "day": 30,
+   "day": 31,
    "of": 52,
    "entry": {
-    "w": "zwischendurch",
+    "w": "demnächst",
     "a": "",
     "pos": "adverb",
-    "ipa": "t͡svɪʃn̩ˈdʊʁç",
-    "en": "in between, now and then",
-    "ex": "Zwischendurch brauche ich eine Pause.",
-    "exEn": "In between I need a break."
+    "ipa": "deːmˈnɛːçst",
+    "en": "soon, in the near future",
+    "ex": "Wir sehen uns demnächst.",
+    "exEn": "We will see each other soon."
    }
   },
   "3": {
-   "day": 30,
+   "day": 31,
    "of": 135,
    "entry": {
-    "w": "Osmose",
+    "w": "Entropie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˌɔsˈmoːzə",
-    "en": "osmosis, diffusion through a membrane",
-    "ex": "Durch Osmose werden Konzentrationsunterschiede von Flüssigkeiten, die durch Membranen getrennt sind, ausgeglichen.",
-    "exEn": "Osmosis equalises differences in concentration between liquids separated by membranes."
+    "ipa": "ɛntʁoˈpiː",
+    "en": "entropy, a measure of disorder",
+    "ex": "Die Entropie des Weltalls ist nicht berechenbar.",
+    "exEn": "The entropy of the universe cannot be calculated."
    }
   }
  }
