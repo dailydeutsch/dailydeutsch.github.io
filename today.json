@@ -1,43 +1,43 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "levels": {
   "1": {
-   "day": 31,
+   "day": 32,
    "of": 313,
    "entry": {
-    "w": "Gabel",
+    "w": "Schüssel",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈɡaːbl̩",
-    "en": "fork",
-    "ex": "Messer und Gabel liegen neben dem Teller.",
-    "exEn": "Knife and fork lie next to the plate."
+    "ipa": "ˈʃʏsl̩",
+    "en": "bowl",
+    "ex": "Gib den Salat in eine große Schüssel.",
+    "exEn": "Put the salad in a large bowl."
    }
   },
   "2": {
-   "day": 31,
+   "day": 32,
    "of": 52,
    "entry": {
-    "w": "demnächst",
+    "w": "ruhig",
     "a": "",
-    "pos": "adverb",
-    "ipa": "deːmˈnɛːçst",
-    "en": "soon, in the near future",
-    "ex": "Wir sehen uns demnächst.",
-    "exEn": "We will see each other soon."
+    "pos": "adverb / adjective",
+    "ipa": "ˈʁuːɪç",
+    "en": "calmly; feel free to",
+    "ex": "Du kannst ruhig fragen.",
+    "exEn": "Feel free to ask."
    }
   },
   "3": {
-   "day": 31,
+   "day": 32,
    "of": 135,
    "entry": {
-    "w": "Entropie",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ɛntʁoˈpiː",
-    "en": "entropy, a measure of disorder",
-    "ex": "Die Entropie des Weltalls ist nicht berechenbar.",
-    "exEn": "The entropy of the universe cannot be calculated."
+    "w": "Isotop",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "izoˈtoːp",
+    "en": "isotope, an atom variant of an element",
+    "ex": "Das Element Wasserstoff (H) hat drei Isotope: 1H (Protium) ohne Neutron, Deuterium mit einem Neutron und Tritium mit zwei Neutronen, jeweils mit einem Proton.",
+    "exEn": "The element hydrogen (H) has three isotopes: 1H (protium) with no neutron, deuterium with one neutron and tritium with two neutrons, each with one proton."
    }
   }
  }
