@@ -1,43 +1,43 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "levels": {
   "1": {
-   "day": 32,
+   "day": 33,
    "of": 313,
    "entry": {
-    "w": "Schüssel",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈʃʏsl̩",
-    "en": "bowl",
-    "ex": "Gib den Salat in eine große Schüssel.",
-    "exEn": "Put the salad in a large bowl."
+    "w": "Teller",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈtɛlɐ",
+    "en": "plate",
+    "ex": "Stell die Teller auf den Tisch.",
+    "exEn": "Put the plates on the table."
    }
   },
   "2": {
-   "day": 32,
+   "day": 33,
    "of": 52,
    "entry": {
-    "w": "ruhig",
+    "w": "klappen",
     "a": "",
-    "pos": "adverb / adjective",
-    "ipa": "ˈʁuːɪç",
-    "en": "calmly; feel free to",
-    "ex": "Du kannst ruhig fragen.",
-    "exEn": "Feel free to ask."
+    "pos": "verb",
+    "ipa": "ˈklapn̩",
+    "en": "to work out, to succeed",
+    "ex": "Hoffentlich klappt alles morgen.",
+    "exEn": "Hopefully everything works out tomorrow."
    }
   },
   "3": {
-   "day": 32,
+   "day": 33,
    "of": 135,
    "entry": {
-    "w": "Isotop",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "izoˈtoːp",
-    "en": "isotope, an atom variant of an element",
-    "ex": "Das Element Wasserstoff (H) hat drei Isotope: 1H (Protium) ohne Neutron, Deuterium mit einem Neutron und Tritium mit zwei Neutronen, jeweils mit einem Proton.",
-    "exEn": "The element hydrogen (H) has three isotopes: 1H (protium) with no neutron, deuterium with one neutron and tritium with two neutrons, each with one proton."
+    "w": "Katalysator",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "katalyˈzaːtoːɐ̯",
+    "en": "catalyst, a substance that speeds up a reaction",
+    "ex": "Bei vielen chemischen Reaktionen werden Katalysatoren zur Reaktionsbeschleunigung verwendet.",
+    "exEn": "Catalysts are used in many chemical reactions to speed them up."
    }
   }
  }
