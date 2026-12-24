@@ -1,43 +1,43 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "levels": {
   "1": {
-   "day": 33,
+   "day": 34,
    "of": 313,
    "entry": {
-    "w": "Teller",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈtɛlɐ",
-    "en": "plate",
-    "ex": "Stell die Teller auf den Tisch.",
-    "exEn": "Put the plates on the table."
+    "w": "schneiden",
+    "a": "",
+    "pos": "verb",
+    "ipa": "ˈʃnaɪ̯dn̩",
+    "en": "to cut",
+    "ex": "Schneide das Brot in Scheiben.",
+    "exEn": "Cut the bread into slices."
    }
   },
   "2": {
-   "day": 33,
+   "day": 34,
    "of": 52,
    "entry": {
-    "w": "klappen",
+    "w": "hinkriegen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈklapn̩",
-    "en": "to work out, to succeed",
-    "ex": "Hoffentlich klappt alles morgen.",
-    "exEn": "Hopefully everything works out tomorrow."
+    "ipa": "ˈhɪnˌkʁiːɡn̩",
+    "en": "to manage, to get something sorted",
+    "ex": "Wir kriegen das schon hin.",
+    "exEn": "We will manage it, do not worry."
    }
   },
   "3": {
-   "day": 33,
+   "day": 34,
    "of": 135,
    "entry": {
-    "w": "Katalysator",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "katalyˈzaːtoːɐ̯",
-    "en": "catalyst, a substance that speeds up a reaction",
-    "ex": "Bei vielen chemischen Reaktionen werden Katalysatoren zur Reaktionsbeschleunigung verwendet.",
-    "exEn": "Catalysts are used in many chemical reactions to speed them up."
+    "w": "Chromosom",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "kʁomoˈzoːm",
+    "en": "chromosome, carrier of genetic information",
+    "ex": "Der Mensch hat 46 Chromosomen.",
+    "exEn": "Humans have 46 chromosomes."
    }
   }
  }
