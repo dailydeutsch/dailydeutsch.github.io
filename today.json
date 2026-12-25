@@ -1,43 +1,43 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "levels": {
   "1": {
-   "day": 34,
+   "day": 35,
    "of": 313,
    "entry": {
-    "w": "schneiden",
+    "w": "schälen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈʃnaɪ̯dn̩",
-    "en": "to cut",
-    "ex": "Schneide das Brot in Scheiben.",
-    "exEn": "Cut the bread into slices."
+    "ipa": "ˈʃɛːlən",
+    "en": "to peel",
+    "ex": "Schäl bitte die Kartoffeln.",
+    "exEn": "Please peel the potatoes."
    }
   },
   "2": {
-   "day": 34,
+   "day": 35,
    "of": 52,
    "entry": {
-    "w": "hinkriegen",
+    "w": "ausmachen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈhɪnˌkʁiːɡn̩",
-    "en": "to manage, to get something sorted",
-    "ex": "Wir kriegen das schon hin.",
-    "exEn": "We will manage it, do not worry."
+    "ipa": "ˈaʊ̯sˌmaxn̩",
+    "en": "to matter, to bother; to turn off",
+    "ex": "Macht es dir etwas aus?",
+    "exEn": "Does it bother you? Do you mind?"
    }
   },
   "3": {
-   "day": 34,
+   "day": 35,
    "of": 135,
    "entry": {
-    "w": "Chromosom",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "kʁomoˈzoːm",
-    "en": "chromosome, carrier of genetic information",
-    "ex": "Der Mensch hat 46 Chromosomen.",
-    "exEn": "Humans have 46 chromosomes."
+    "w": "Genotyp",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ɡenoˈtyːp",
+    "en": "genotype, the sum of an organism's genes",
+    "ex": "Die Genotypen der beiden Generationen unterscheiden sich signifikant.",
+    "exEn": "The genotypes of the two generations differ significantly."
    }
   }
  }
