@@ -1,43 +1,43 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "levels": {
   "1": {
-   "day": 35,
+   "day": 36,
    "of": 313,
    "entry": {
-    "w": "schälen",
+    "w": "rühren",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈʃɛːlən",
-    "en": "to peel",
-    "ex": "Schäl bitte die Kartoffeln.",
-    "exEn": "Please peel the potatoes."
+    "ipa": "ˈʁyːʁən",
+    "en": "to stir",
+    "ex": "Rühr die Soße langsam um.",
+    "exEn": "Stir the sauce slowly."
    }
   },
   "2": {
-   "day": 35,
+   "day": 36,
    "of": 52,
    "entry": {
-    "w": "ausmachen",
+    "w": "erledigen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈaʊ̯sˌmaxn̩",
-    "en": "to matter, to bother; to turn off",
-    "ex": "Macht es dir etwas aus?",
-    "exEn": "Does it bother you? Do you mind?"
+    "ipa": "ɛɐ̯ˈleːdɪɡn̩",
+    "en": "to get done, to take care of",
+    "ex": "Ich muss noch Einkäufe erledigen.",
+    "exEn": "I still have to do the shopping."
    }
   },
   "3": {
-   "day": 35,
+   "day": 36,
    "of": 135,
    "entry": {
-    "w": "Genotyp",
+    "w": "Phänotyp",
     "a": "der",
     "pos": "noun · masculine",
-    "ipa": "ɡenoˈtyːp",
-    "en": "genotype, the sum of an organism's genes",
-    "ex": "Die Genotypen der beiden Generationen unterscheiden sich signifikant.",
-    "exEn": "The genotypes of the two generations differ significantly."
+    "ipa": "ˈfɛːnoˌtyːp",
+    "en": "phenotype, the visible traits of an organism",
+    "ex": "Die Phänotypen der beiden Schwesterarten unterscheiden sich deutlich voneinander.",
+    "exEn": "The phenotypes of the two sister species differ clearly from each other."
    }
   }
  }
