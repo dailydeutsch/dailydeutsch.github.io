@@ -1,43 +1,43 @@
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "levels": {
   "1": {
-   "day": 36,
+   "day": 37,
    "of": 313,
    "entry": {
-    "w": "rühren",
+    "w": "braten",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈʁyːʁən",
-    "en": "to stir",
-    "ex": "Rühr die Soße langsam um.",
-    "exEn": "Stir the sauce slowly."
+    "ipa": "ˈbʁaːtn̩",
+    "en": "to fry, to roast",
+    "ex": "Brate das Fleisch in Öl.",
+    "exEn": "Fry the meat in oil."
    }
   },
   "2": {
-   "day": 36,
+   "day": 37,
    "of": 52,
    "entry": {
-    "w": "erledigen",
+    "w": "gönnen",
     "a": "",
     "pos": "verb",
-    "ipa": "ɛɐ̯ˈleːdɪɡn̩",
-    "en": "to get done, to take care of",
-    "ex": "Ich muss noch Einkäufe erledigen.",
-    "exEn": "I still have to do the shopping."
+    "ipa": "ˈɡœnən",
+    "en": "to treat yourself; to not begrudge",
+    "ex": "Gönn dir eine Pause.",
+    "exEn": "Treat yourself to a break."
    }
   },
   "3": {
-   "day": 36,
+   "day": 37,
    "of": 135,
    "entry": {
-    "w": "Phänotyp",
-    "a": "der",
-    "pos": "noun · masculine",
-    "ipa": "ˈfɛːnoˌtyːp",
-    "en": "phenotype, the visible traits of an organism",
-    "ex": "Die Phänotypen der beiden Schwesterarten unterscheiden sich deutlich voneinander.",
-    "exEn": "The phenotypes of the two sister species differ clearly from each other."
+    "w": "Taxonomie",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˌtaksonoˈmiː",
+    "en": "taxonomy, the classification of organisms",
+    "ex": "Die Taxonomie der Reptilien befindet sich gerade im Umbruch.",
+    "exEn": "The taxonomy of reptiles is currently in upheaval."
    }
   }
  }
