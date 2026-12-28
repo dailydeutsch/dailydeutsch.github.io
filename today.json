@@ -1,43 +1,43 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "levels": {
   "1": {
-   "day": 37,
+   "day": 38,
    "of": 313,
    "entry": {
-    "w": "braten",
+    "w": "backen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈbʁaːtn̩",
-    "en": "to fry, to roast",
-    "ex": "Brate das Fleisch in Öl.",
-    "exEn": "Fry the meat in oil."
+    "ipa": "ˈbakn̩",
+    "en": "to bake",
+    "ex": "Wir backen heute einen Kuchen.",
+    "exEn": "We are baking a cake today."
    }
   },
   "2": {
-   "day": 37,
+   "day": 38,
    "of": 52,
    "entry": {
-    "w": "gönnen",
+    "w": "quatschen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈɡœnən",
-    "en": "to treat yourself; to not begrudge",
-    "ex": "Gönn dir eine Pause.",
-    "exEn": "Treat yourself to a break."
+    "ipa": "ˈkvatʃn̩",
+    "en": "to chat, to natter",
+    "ex": "Wir haben stundenlang gequatscht.",
+    "exEn": "We chatted for hours."
    }
   },
   "3": {
-   "day": 37,
+   "day": 38,
    "of": 135,
    "entry": {
-    "w": "Taxonomie",
+    "w": "Supraleitung",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˌtaksonoˈmiː",
-    "en": "taxonomy, the classification of organisms",
-    "ex": "Die Taxonomie der Reptilien befindet sich gerade im Umbruch.",
-    "exEn": "The taxonomy of reptiles is currently in upheaval."
+    "ipa": "ˈzuːpʁaˌlaɪ̯tʊŋ",
+    "en": "superconductivity, zero electrical resistance at low temperature",
+    "ex": "Am Quecksilber wurde vom niederländischen Physiker Heike Kamerlingh Onnes im Jahre 1911 das erste Mal das Phänomen der Supraleitung entdeckt.",
+    "exEn": "The phenomenon of superconductivity was first discovered in mercury by the Dutch physicist Heike Kamerlingh Onnes in 1911."
    }
   }
  }
