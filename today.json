@@ -1,43 +1,43 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "levels": {
   "1": {
-   "day": 38,
+   "day": 39,
    "of": 313,
    "entry": {
-    "w": "backen",
+    "w": "würzen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈbakn̩",
-    "en": "to bake",
-    "ex": "Wir backen heute einen Kuchen.",
-    "exEn": "We are baking a cake today."
+    "ipa": "ˈvʏʁt͡sn̩",
+    "en": "to season, to spice",
+    "ex": "Würze die Suppe mit Salz und Pfeffer.",
+    "exEn": "Season the soup with salt and pepper."
    }
   },
   "2": {
-   "day": 38,
+   "day": 39,
    "of": 52,
    "entry": {
-    "w": "quatschen",
+    "w": "meckern",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈkvatʃn̩",
-    "en": "to chat, to natter",
-    "ex": "Wir haben stundenlang gequatscht.",
-    "exEn": "We chatted for hours."
+    "ipa": "ˈmɛkɐn",
+    "en": "to moan, to complain",
+    "ex": "Hör auf zu meckern!",
+    "exEn": "Stop moaning!"
    }
   },
   "3": {
-   "day": 38,
+   "day": 39,
    "of": 135,
    "entry": {
-    "w": "Supraleitung",
-    "a": "die",
-    "pos": "noun · feminine",
-    "ipa": "ˈzuːpʁaˌlaɪ̯tʊŋ",
-    "en": "superconductivity, zero electrical resistance at low temperature",
-    "ex": "Am Quecksilber wurde vom niederländischen Physiker Heike Kamerlingh Onnes im Jahre 1911 das erste Mal das Phänomen der Supraleitung entdeckt.",
-    "exEn": "The phenomenon of superconductivity was first discovered in mercury by the Dutch physicist Heike Kamerlingh Onnes in 1911."
+    "w": "Dasein",
+    "a": "das",
+    "pos": "noun · neuter",
+    "ipa": "ˈdaːˌzaɪ̯n",
+    "en": "existence, being in the world",
+    "ex": "Sie freuten sich ihres Daseins.",
+    "exEn": "They rejoiced in their existence."
    }
   }
  }
