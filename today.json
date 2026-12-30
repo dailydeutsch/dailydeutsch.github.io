@@ -1,43 +1,43 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "levels": {
   "1": {
-   "day": 39,
+   "day": 40,
    "of": 313,
    "entry": {
-    "w": "würzen",
+    "w": "probieren",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈvʏʁt͡sn̩",
-    "en": "to season, to spice",
-    "ex": "Würze die Suppe mit Salz und Pfeffer.",
-    "exEn": "Season the soup with salt and pepper."
+    "ipa": "pʁoˈbiːʁən",
+    "en": "to taste, to try",
+    "ex": "Probier mal, ob es genug Salz hat.",
+    "exEn": "Taste it and see if it has enough salt."
    }
   },
   "2": {
-   "day": 39,
+   "day": 40,
    "of": 52,
    "entry": {
-    "w": "meckern",
+    "w": "jammern",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈmɛkɐn",
-    "en": "to moan, to complain",
-    "ex": "Hör auf zu meckern!",
-    "exEn": "Stop moaning!"
+    "ipa": "ˈjamɐn",
+    "en": "to whine, to lament",
+    "ex": "Er jammert über das Wetter.",
+    "exEn": "He is whining about the weather."
    }
   },
   "3": {
-   "day": 39,
+   "day": 40,
    "of": 135,
    "entry": {
-    "w": "Dasein",
-    "a": "das",
-    "pos": "noun · neuter",
-    "ipa": "ˈdaːˌzaɪ̯n",
-    "en": "existence, being in the world",
-    "ex": "Sie freuten sich ihres Daseins.",
-    "exEn": "They rejoiced in their existence."
+    "w": "Weltanschauung",
+    "a": "die",
+    "pos": "noun · feminine",
+    "ipa": "ˈvɛltʔanˌʃaʊ̯ʊŋ",
+    "en": "worldview, a system of ideas about the world",
+    "ex": "Es gibt mehrere unterschiedliche Weltanschauungen.",
+    "exEn": "There are several different worldviews."
    }
   }
  }
