@@ -1,43 +1,43 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "levels": {
   "1": {
-   "day": 40,
+   "day": 41,
    "of": 313,
    "entry": {
-    "w": "probieren",
+    "w": "lecker",
     "a": "",
-    "pos": "verb",
-    "ipa": "pʁoˈbiːʁən",
-    "en": "to taste, to try",
-    "ex": "Probier mal, ob es genug Salz hat.",
-    "exEn": "Taste it and see if it has enough salt."
+    "pos": "adjective",
+    "ipa": "ˈlɛkɐ",
+    "en": "tasty, delicious",
+    "ex": "Das Essen ist wirklich lecker.",
+    "exEn": "The food is really tasty."
    }
   },
   "2": {
-   "day": 40,
+   "day": 41,
    "of": 52,
    "entry": {
-    "w": "jammern",
+    "w": "aufpassen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈjamɐn",
-    "en": "to whine, to lament",
-    "ex": "Er jammert über das Wetter.",
-    "exEn": "He is whining about the weather."
+    "ipa": "ˈaʊ̯fˌpasn̩",
+    "en": "to watch out, to pay attention",
+    "ex": "Pass auf die Stufe auf!",
+    "exEn": "Watch out for the step!"
    }
   },
   "3": {
-   "day": 40,
+   "day": 41,
    "of": 135,
    "entry": {
-    "w": "Weltanschauung",
+    "w": "Aufhebung",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈvɛltʔanˌʃaʊ̯ʊŋ",
-    "en": "worldview, a system of ideas about the world",
-    "ex": "Es gibt mehrere unterschiedliche Weltanschauungen.",
-    "exEn": "There are several different worldviews."
+    "ipa": "ˈaʊ̯fˌheːbʊŋ",
+    "en": "sublation, abolition that also preserves and lifts up",
+    "ex": "Die Aufhebung des Jesuitenordens erfolgte 1773 durch Papst Clemens XIV. auf Druck der Könige von Frankreich, Spanien und Portugal.",
+    "exEn": "The suppression of the Jesuit order took place in 1773 by Pope Clement XIV under pressure from the kings of France, Spain and Portugal."
    }
   }
  }
