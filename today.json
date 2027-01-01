@@ -1,43 +1,43 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "levels": {
   "1": {
-   "day": 41,
+   "day": 42,
    "of": 313,
    "entry": {
-    "w": "lecker",
+    "w": "scharf",
     "a": "",
     "pos": "adjective",
-    "ipa": "ˈlɛkɐ",
-    "en": "tasty, delicious",
-    "ex": "Das Essen ist wirklich lecker.",
-    "exEn": "The food is really tasty."
+    "ipa": "ʃaʁf",
+    "en": "spicy, sharp",
+    "ex": "Die Soße ist mir zu scharf.",
+    "exEn": "The sauce is too spicy for me."
    }
   },
   "2": {
-   "day": 41,
+   "day": 42,
    "of": 52,
    "entry": {
-    "w": "aufpassen",
+    "w": "zocken",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈaʊ̯fˌpasn̩",
-    "en": "to watch out, to pay attention",
-    "ex": "Pass auf die Stufe auf!",
-    "exEn": "Watch out for the step!"
+    "ipa": "ˈt͡sɔkn̩",
+    "en": "to play games, to gamble",
+    "ex": "Die Jungs zocken den ganzen Abend.",
+    "exEn": "The lads are gaming all evening."
    }
   },
   "3": {
-   "day": 41,
+   "day": 42,
    "of": 135,
    "entry": {
-    "w": "Aufhebung",
+    "w": "Ontologie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˈaʊ̯fˌheːbʊŋ",
-    "en": "sublation, abolition that also preserves and lifts up",
-    "ex": "Die Aufhebung des Jesuitenordens erfolgte 1773 durch Papst Clemens XIV. auf Druck der Könige von Frankreich, Spanien und Portugal.",
-    "exEn": "The suppression of the Jesuit order took place in 1773 by Pope Clement XIV under pressure from the kings of France, Spain and Portugal."
+    "ipa": "ˌɔntoloˈɡiː",
+    "en": "ontology, the study of being and existence",
+    "ex": "Die Frage nach dem Seienden und dem Sein, […] ist die Kernfrage der Ontologie und die schwierigste und abstrakteste Frage der ganzen Philosophie überhaupt.",
+    "exEn": "The question of beings and of Being is the central question of ontology and the most difficult and abstract question in all of philosophy."
    }
   }
  }
