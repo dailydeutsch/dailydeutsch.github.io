@@ -1,43 +1,43 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "levels": {
   "1": {
-   "day": 42,
+   "day": 43,
    "of": 313,
    "entry": {
-    "w": "scharf",
-    "a": "",
-    "pos": "adjective",
-    "ipa": "ʃaʁf",
-    "en": "spicy, sharp",
-    "ex": "Die Soße ist mir zu scharf.",
-    "exEn": "The sauce is too spicy for me."
+    "w": "Apfel",
+    "a": "der",
+    "pos": "noun · masculine",
+    "ipa": "ˈapfl̩",
+    "en": "apple",
+    "ex": "Ein Apfel am Tag hält den Doktor fern.",
+    "exEn": "An apple a day keeps the doctor away."
    }
   },
   "2": {
-   "day": 42,
+   "day": 43,
    "of": 52,
    "entry": {
-    "w": "zocken",
+    "w": "abhängen",
     "a": "",
     "pos": "verb",
-    "ipa": "ˈt͡sɔkn̩",
-    "en": "to play games, to gamble",
-    "ex": "Die Jungs zocken den ganzen Abend.",
-    "exEn": "The lads are gaming all evening."
+    "ipa": "ˈapˌhɛŋən",
+    "en": "to hang out; to depend on",
+    "ex": "Wir hängen am See ab.",
+    "exEn": "We are hanging out at the lake."
    }
   },
   "3": {
-   "day": 42,
+   "day": 43,
    "of": 135,
    "entry": {
-    "w": "Ontologie",
+    "w": "Phänomenologie",
     "a": "die",
     "pos": "noun · feminine",
-    "ipa": "ˌɔntoloˈɡiː",
-    "en": "ontology, the study of being and existence",
-    "ex": "Die Frage nach dem Seienden und dem Sein, […] ist die Kernfrage der Ontologie und die schwierigste und abstrakteste Frage der ganzen Philosophie überhaupt.",
-    "exEn": "The question of beings and of Being is the central question of ontology and the most difficult and abstract question in all of philosophy."
+    "ipa": "fɛnomenoloˈɡiː",
+    "en": "phenomenology, the study of phenomena as experienced",
+    "ex": "Da Wissenschaft an sich eine Lehre der Erscheinungen und ihrer Zusammenhänge ist, bezeichnet Phänomenologie eine Methodik, die die deskriptiven Aspekte der Wissenschaft gegen die experimentellen und theoretischen Methoden abgrenzt.",
+    "exEn": "Since science in itself is the study of appearances and their connections, phenomenology denotes a method that sets the descriptive aspects of science apart from experimental and theoretical methods."
    }
   }
  }
